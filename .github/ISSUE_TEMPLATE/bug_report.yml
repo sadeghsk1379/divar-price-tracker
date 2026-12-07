@@ -1,0 +1,67 @@
+name: Bug report
+description: Something is broken or gives a wrong answer
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. The three things that make a bug actionable are
+        below — without them it usually takes a round trip to reproduce.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - Scraping / no listings found
+        - Product clustering (wrong grouping)
+        - Reference price (Torob)
+        - Verdict / profit calculation
+        - Dashboard / HTML output
+        - Windows launcher (run.bat)
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include the exact message or the wrong number.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Smallest reproduction
+      description: |
+        A target URL plus the thresholds in your config is usually enough.
+        For a clustering or verdict bug, the listing titles and prices are the
+        important part.
+      render: json
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: v1.0.0 / main@abc1234
+    validations:
+      required: false
+
+  - type: input
+    id: python
+    attributes:
+      label: Python version and OS
+      placeholder: 3.12.1 on Windows 11
+    validations:
+      required: true

@@ -1,0 +1,158 @@
+# Architecture
+
+How the pipeline is put together, and — more usefully — which failure mode each
+piece exists to prevent.
+
+## The pipeline
+
+```
+config.json
+   │
+   ▼
+divar_tracker.py ── scrape ──▶ SQLite (ads, snapshots, price_events)
+   │                                   │
+   │                                   ▼
+   │                            autoref.py  ──▶ product key
+   │                                   │
+   │                                   ▼
+   │                            torob_ref.py ──▶ reference price (cached)
+   │                                   │
+   │                                   ▼
+   │                            profit.py   ──▶ verdict per listing
+   │                                   │
+   └──────────────▶ report.html ◀──────┘
+```
+
+Two entry points: `divar_tracker.py --serve` for the long-running dashboard, and
+`scan.py` for a single pass with output on stdout.
+
+## Storage
+
+Three tables, deliberately denormalised for read speed:
+
+| Table | Grain | Purpose |
+|-------|-------|---------|
+| `ads` | one row per (target, token) | current state of a listing, `first_seen` / `last_seen` / `seen_count` |
+| `snapshots` | one row per scrape pass | aggregate market state: count, min, max, mean, median, pages, success |
+| `price_events` | one row per price change | append-only history; `ads` only keeps the latest price |
+
+`snapshots` is what makes the history chart possible without rescanning `ads`,
+and `price_events` is what makes "this listing dropped 8% overnight" answerable.
+
+The database is a file. There is no migration framework; the schema is created
+with `CREATE TABLE IF NOT EXISTS` and has not needed a change since the first
+version. If it ever does, the migration will be a small script, not Alembic.
+
+## Product clustering
+
+This is the part that decides whether every number downstream is right.
+
+A Divar search for `آیفون ۱۳` returns, mixed together:
+
+```
+آیفون ۱۳ نرمال 128 گیگ        ─┐
+ایفون 13 128GB                 ├─ same product
+iPhone 13 (128) — کارکرده     ─┘
+آیفون ۱۳ پرو مکس ۲۵۶           ── different product
+آیفون ۱۳ نرمال ۱۲۸ — در حد نو  ── same product, different condition
+```
+
+`autoref.py` turns a title into a structured key:
+
+```
+(brand, model_tuple, variant, storage_gb, condition)
+("iphone", ("13",), "normal", 128, "used")
+```
+
+Rules that took the longest to get right:
+
+- **Normalise before matching.** Persian `ی`/`ک` vs Arabic `ي`/`ك`, ZWNJ,
+  Persian `۱۳` vs Latin `13`, and `گیگ`/`GB`/`gig` all collapse to one form.
+- **Brand aliases are ordered specific-before-general.** `اپل آیفون ۱۳` must
+  resolve to `iphone`, not `apple`.
+- **Storage is not part of the model number.** If `128` stays inside the model
+  tuple, `("13","128")` and `("13","256")` split into two products — which is
+  wrong for pricing, right for inventory.
+- **Variant is a separate axis.** `Pro Max` and `normal` are different products
+  with different prices, but the same model family.
+
+## Price basis
+
+The single most important decision in the project.
+
+The naive approach is to price a listing against the reference site. That is
+wrong here, because Torob lists **new retail stock** and Divar is mostly **used
+goods**. Comparing the two roughly doubles the apparent profit, and the error is
+systematic — it always points the same way, so it looks like signal.
+
+So the basis is chosen in this order:
+
+| Situation | Basis used | Confidence |
+|-----------|-----------|------------|
+| ≥ 10 comparable listings of the same product | median of peers | high |
+| 5–9 comparable peers | median of peers | medium |
+| < 5 peers, group has enough data | median of the product *group* | low, with a caveat |
+| neither | no basis → `نامعتبر` | none |
+
+Torob is used for two things only: a sanity ceiling, and a cross-check when the
+peer sample is thin. It is never the number the verdict is computed from.
+
+## The verdict
+
+```
+costs  = sell × sell_fee%  +  sell × risk%  +  shipping + promo
+profit = sell − costs − price
+margin = profit / price × 100
+```
+
+`risk%` is a deliberate haircut on the sale price — the buffer for the listing
+being worse than described, taking longer to sell, or not selling at all. It is
+subtracted before the margin is computed, so a "profitable" verdict already has
+the risk priced in.
+
+| Condition | Verdict |
+|-----------|---------|
+| `margin ≥ threshold` **and** `margin > too_good_pct` | **مشکوک** — too good to be true; check it by hand |
+| `margin ≥ threshold` | **ارزش دارد** — worth buying |
+| `profit > 0` but below threshold | **ارزش ندارد** — real but too thin |
+| `profit ≤ 0` | **ارزش ندارد** |
+| no valid basis | **نامعتبر** — cannot judge |
+
+The `too_good_pct` branch is not a rounding guard. A listing priced 40% under a
+well-sampled median is far more likely to be a scam, a stolen phone, or a typo
+than an arbitrage opportunity. The tool says so instead of saying "buy".
+
+## Dashboard
+
+`report.html` is generated by `render_html()`: one string, one `<script>` block,
+data injected as JSON into `const DATA`. No build step, no CDN, no framework, so
+it works offline and can be opened as a file.
+
+Because listing titles come from strangers and land inside a `<script>` element,
+the JSON payload is escaped (`<`, `>`, `&`, U+2028, U+2029 → `\uXXXX`).
+`test_render.py` exists to keep that true.
+
+Live mode polls `api/data` every few seconds; file mode reloads the page. If two
+polls fail in a row the UI switches to an explicit offline state rather than
+retrying forever.
+
+## Why the standard library only
+
+The tool is meant to be run by someone who double-clicks `run.bat` on a Windows
+machine behind a filtered connection, where `pip install` is not guaranteed to
+work. A single dependency would turn "download and run" into "set up Python
+packaging first".
+
+The cost is real: no `requests`, no `bs4`, no `jinja2`. The HTTP client is
+`urllib`, the templating is string concatenation, and the parsing is plain `json`
+over Divar's own endpoints (`api.divar.ir/v8/...`) rather than HTML. That is
+acceptable because the parsing surface is small and covered by fixtures.
+
+## Extension points
+
+- **New target** — add an entry to `targets` in `config.json`. Nothing else.
+- **New marketplace** — implement the same three calls `divar_tracker.py` makes
+  (search page → listing tokens → listing detail) and reuse everything
+  downstream; the clustering and pricing do not care where the rows came from.
+- **New verdict rule** — `profit.py` is the only place that decides anything.
+  Add a test to `test_profit.py` first.

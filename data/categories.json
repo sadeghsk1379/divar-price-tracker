@@ -1,0 +1,491 @@
+{
+ "harvested_at": "2026-10-01T10:33:08+03:30",
+ "count": 97,
+ "categories": {
+  "vehicles": {
+   "name": "وسایل نقلیه",
+   "parent": "",
+   "level": 0
+  },
+  "electronic-devices": {
+   "name": "کالای دیجیتال",
+   "parent": "",
+   "level": 0
+  },
+  "home-kitchen": {
+   "name": "خانه و آشپزخانه",
+   "parent": "",
+   "level": 0
+  },
+  "services": {
+   "name": "خدمات",
+   "parent": "",
+   "level": 0
+  },
+  "personal": {
+   "name": "وسایل شخصی",
+   "parent": "",
+   "level": 0
+  },
+  "jobs": {
+   "name": "استخدام و کاریابی",
+   "parent": "",
+   "level": 0
+  },
+  "real-estate": {
+   "name": "املاک",
+   "parent": "",
+   "level": 0
+  },
+  "education": {
+   "name": "استخدام آموزشی",
+   "parent": "jobs",
+   "level": 1
+  },
+  "clothing": {
+   "name": "لباس",
+   "parent": "clothing-and-shoes",
+   "level": 2
+  },
+  "cars": {
+   "name": "خودرو",
+   "parent": "vehicles",
+   "level": 1
+  },
+  "motorcycles": {
+   "name": "موتورسیکلت",
+   "parent": "vehicles",
+   "level": 1
+  },
+  "chair-bench": {
+   "name": "صندلی و نیمکت",
+   "parent": "furniture-wood",
+   "level": 2
+  },
+  "mobile-phones": {
+   "name": "موبایل",
+   "parent": "mobile-tablet",
+   "level": 2
+  },
+  "tools-materials-equipment": {
+   "name": "تجهیزات و صنعتی",
+   "parent": "",
+   "level": 0
+  },
+  "tv-projector": {
+   "name": "تلویزیون و پروژکتور",
+   "parent": "audio-video",
+   "level": 2
+  },
+  "industrial-machinery": {
+   "name": "ماشین‌آلات صنعتی",
+   "parent": "tools-materials-equipment",
+   "level": 1
+  },
+  "parts-accessories": {
+   "name": "قطعات یدکی و لوازم جانبی",
+   "parent": "vehicles",
+   "level": 1
+  },
+  "light": {
+   "name": "خودرو سواری و وانت",
+   "parent": "cars",
+   "level": 2
+  },
+  "mobile-tablet-accessories": {
+   "name": "لوازم جانبی موبایل و تبلت",
+   "parent": "mobile-tablet",
+   "level": 2
+  },
+  "CCTV": {
+   "name": "دوربین مداربسته",
+   "parent": "audio-video",
+   "level": 2
+  },
+  "sim-card": {
+   "name": "سیم‌کارت",
+   "parent": "mobile-tablet",
+   "level": 2
+  },
+  "parts-and-accessories": {
+   "name": "قطعات و لوازم جانبی رایانه",
+   "parent": "computers",
+   "level": 2
+  },
+  "game-consoles-and-video-games": {
+   "name": "کنسول، بازی ویدئویی و آنلاین",
+   "parent": "electronic-devices",
+   "level": 1
+  },
+  "modem-and-network-equipment": {
+   "name": "مودم و تجهیزات شبکه",
+   "parent": "computers",
+   "level": 2
+  },
+  "laptops": {
+   "name": "رایانه همراه",
+   "parent": "computers",
+   "level": 2
+  },
+  "audio-video": {
+   "name": "صوتی و تصویری",
+   "parent": "electronic-devices",
+   "level": 1
+  },
+  "food-and-drink": {
+   "name": "خوردنی و آشامیدنی",
+   "parent": "home-kitchen",
+   "level": 1
+  },
+  "sewing-accessories": {
+   "name": "لوازم خیاطی و بافتنی",
+   "parent": "sewing-knitting",
+   "level": 2
+  },
+  "natural-plants": {
+   "name": "گل و گیاه طبیعی",
+   "parent": "decoration",
+   "level": 2
+  },
+  "containers": {
+   "name": "ظروف نگهدارنده، پلاستیکی، یک‌بارمصرف",
+   "parent": "kitchen-utensils",
+   "level": 2
+  },
+  "desk": {
+   "name": "میز تحریر و کامپیوتر",
+   "parent": "furniture-wood",
+   "level": 2
+  },
+  "wc-accessories": {
+   "name": "لوازم سرویس بهداشتی",
+   "parent": "bathrooms",
+   "level": 2
+  },
+  "furniture": {
+   "name": "مبلمان خانگی و میز عسلی",
+   "parent": "furniture-wood",
+   "level": 2
+  },
+  "mattress": {
+   "name": "تشک تختخواب",
+   "parent": "sleep-goods",
+   "level": 2
+  },
+  "bed-service": {
+   "name": "تخت و سرویس خواب",
+   "parent": "furniture-wood",
+   "level": 2
+  },
+  "dining-table": {
+   "name": "میز و صندلی غذاخوری",
+   "parent": "furniture-wood",
+   "level": 2
+  },
+  "pot-kettle": {
+   "name": "قوری، کتری، قهوه‌ساز دستی",
+   "parent": "kitchen-utensils",
+   "level": 2
+  },
+  "carpet": {
+   "name": "فرش",
+   "parent": "carpet-moquette",
+   "level": 2
+  },
+  "range-hood": {
+   "name": "هود",
+   "parent": "appliance",
+   "level": 2
+  },
+  "curtains-table-cover": {
+   "name": "پرده، رانر، رومیزی",
+   "parent": "decoration",
+   "level": 2
+  },
+  "wall-clock": {
+   "name": "ساعت دیواری و تزئینی",
+   "parent": "decoration",
+   "level": 2
+  },
+  "teaching": {
+   "name": "خدمات آموزشی",
+   "parent": "services",
+   "level": 1
+  },
+  "craftsmen": {
+   "name": "خدمات پیشه و مهارت",
+   "parent": "services",
+   "level": 1
+  },
+  "transport": {
+   "name": "خدمات حمل و نقل",
+   "parent": "services",
+   "level": 1
+  },
+  "car-and-motor": {
+   "name": "خدمات خودرو و موتورسیکلت",
+   "parent": "services",
+   "level": 1
+  },
+  "accounting-and-finance": {
+   "name": "خدمات مالی، حقوقی و اداری",
+   "parent": "services",
+   "level": 1
+  },
+  "catering": {
+   "name": "خدمات پذیرایی، مراسم",
+   "parent": "services",
+   "level": 1
+  },
+  "beauty-and-haircare": {
+   "name": "خدمات زیبایی و سلامت",
+   "parent": "services",
+   "level": 1
+  },
+  "cleaning": {
+   "name": "خدمات نظافت",
+   "parent": "services",
+   "level": 1
+  },
+  "jewelry-and-watches": {
+   "name": "زیورآلات و اکسسوری",
+   "parent": "personal",
+   "level": 1
+  },
+  "health-beauty": {
+   "name": "آرایشی، بهداشتی، درمانی",
+   "parent": "personal",
+   "level": 1
+  },
+  "childrens-clothing-and-shoe": {
+   "name": "کفش و لباس بچه",
+   "parent": "baby-and-toys",
+   "level": 2
+  },
+  "shoes-belt-bag": {
+   "name": "کیف، کفش، کمربند",
+   "parent": "clothing-and-shoes",
+   "level": 2
+  },
+  "childrens-furniture": {
+   "name": "اسباب و اثاث بچه",
+   "parent": "baby-and-toys",
+   "level": 2
+  },
+  "jewelry": {
+   "name": "جواهرات",
+   "parent": "jewelry-and-watches",
+   "level": 2
+  },
+  "watches": {
+   "name": "ساعت",
+   "parent": "jewelry-and-watches",
+   "level": 2
+  },
+  "rhinestones": {
+   "name": "بدلیجات",
+   "parent": "jewelry-and-watches",
+   "level": 2
+  },
+  "transportation": {
+   "name": "استخدام حمل و نقل",
+   "parent": "jobs",
+   "level": 1
+  },
+  "janitorial-cleaning": {
+   "name": "استخدام سرایداری و نظافت",
+   "parent": "jobs",
+   "level": 1
+  },
+  "media-advertising": {
+   "name": "استخدام هنری و رسانه",
+   "parent": "jobs",
+   "level": 1
+  },
+  "sales-marketing": {
+   "name": "استخدام بازاریابی و فروش",
+   "parent": "jobs",
+   "level": 1
+  },
+  "industrial-technology": {
+   "name": "استخدام صنعتی، فنی، مهندسی",
+   "parent": "jobs",
+   "level": 1
+  },
+  "accounting-finance-legal": {
+   "name": "استخدام مالی، حسابداری، حقوقی",
+   "parent": "jobs",
+   "level": 1
+  },
+  "care-health-beauty": {
+   "name": "استخدام درمانی، زیبایی، بهداشتی",
+   "parent": "jobs",
+   "level": 1
+  },
+  "shop-restaurant": {
+   "name": "استخدام خدمات فروشگاه و رستوران",
+   "parent": "jobs",
+   "level": 1
+  },
+  "administration-and-hr": {
+   "name": "استخدام اداری و مدیریت",
+   "parent": "jobs",
+   "level": 1
+  },
+  "computer-and-it": {
+   "name": "استخدام رایانه و فناوری اطلاعات",
+   "parent": "jobs",
+   "level": 1
+  },
+  "presell": {
+   "name": "پیش‌فروش املاک",
+   "parent": "real-estate-services",
+   "level": 2
+  },
+  "office-sell": {
+   "name": "فروش دفتر کار، اتاق اداری، مطب",
+   "parent": "commercial-sell",
+   "level": 2
+  },
+  "partnership": {
+   "name": "مشارکت در ساخت املاک",
+   "parent": "real-estate-services",
+   "level": 2
+  },
+  "building-equipment": {
+   "name": "مصالح و تجهیزات ساختمان",
+   "parent": "tools-materials-equipment",
+   "level": 1
+  },
+  "toolbox": {
+   "name": "ابزارآلات",
+   "parent": "tools-materials-equipment",
+   "level": 1
+  },
+  "shop-and-cash": {
+   "name": "فروشگاه و مغازه",
+   "parent": "work-equipment",
+   "level": 2
+  },
+  "batch": {
+   "name": "عمده‌فروشی",
+   "parent": "tools-materials-equipment",
+   "level": 1
+  },
+  "cafe-and-restaurant": {
+   "name": "کافی‌شاپ و رستوران",
+   "parent": "work-equipment",
+   "level": 2
+  },
+  "stereo-surround": {
+   "name": "سیستم صوتی خانگی",
+   "parent": "audio-video",
+   "level": 2
+  },
+  "mp3-player": {
+   "name": "پخش‌کننده همراه",
+   "parent": "audio-video",
+   "level": 2
+  },
+  "camera-camcoders": {
+   "name": "دوربین عکاسی و فیلم‌برداری",
+   "parent": "audio-video",
+   "level": 2
+  },
+  "furniture-wood": {
+   "name": "مبلمان و صنایع چوب",
+   "parent": "home-kitchen",
+   "level": 1
+  },
+  "work-equipment": {
+   "name": "تجهیزات کسب‌وکار",
+   "parent": "tools-materials-equipment",
+   "level": 1
+  },
+  "carpet-moquette": {
+   "name": "فرش، گلیم، موکت",
+   "parent": "home-kitchen",
+   "level": 1
+  },
+  "baby-and-toys": {
+   "name": "وسایل بچه و اسباب‌بازی",
+   "parent": "personal",
+   "level": 1
+  },
+  "clothing-and-shoes": {
+   "name": "کیف، کفش، لباس",
+   "parent": "personal",
+   "level": 1
+  },
+  "kitchen-utensils": {
+   "name": "ظروف و لوازم آشپزخانه",
+   "parent": "home-kitchen",
+   "level": 1
+  },
+  "decoration": {
+   "name": "لوازم دکوری و تزئینی",
+   "parent": "home-kitchen",
+   "level": 1
+  },
+  "appliance": {
+   "name": "لوازم خانگی برقی",
+   "parent": "home-kitchen",
+   "level": 1
+  },
+  "refrigerator-freezer": {
+   "name": "یخچال و فریزر",
+   "parent": "appliance",
+   "level": 2
+  },
+  "computers": {
+   "name": "رایانه",
+   "parent": "electronic-devices",
+   "level": 1
+  },
+  "sleep-goods": {
+   "name": "تشک، روتختی، رختخواب",
+   "parent": "home-kitchen",
+   "level": 1
+  },
+  "mobile-tablet": {
+   "name": "موبایل و تبلت",
+   "parent": "electronic-devices",
+   "level": 1
+  },
+  "commercial-sell": {
+   "name": "فروش دفتر اداری و تجاری",
+   "parent": "real-estate",
+   "level": 1
+  },
+  "real-estate-services": {
+   "name": "پروژه‌های ساخت‌وساز",
+   "parent": "real-estate",
+   "level": 1
+  },
+  "stationery": {
+   "name": "لوازم التحریر",
+   "parent": "personal",
+   "level": 1
+  },
+  "residential-sell": {
+   "name": "فروش مسکونی",
+   "parent": "real-estate",
+   "level": 1
+  },
+  "apartment-sell": {
+   "name": "فروش آپارتمان",
+   "parent": "residential-sell",
+   "level": 2
+  },
+  "sewing-knitting": {
+   "name": "خیاطی و بافتنی",
+   "parent": "home-kitchen",
+   "level": 1
+  },
+  "bathrooms": {
+   "name": "حمام و سرویس بهداشتی",
+   "parent": "home-kitchen",
+   "level": 1
+  }
+ }
+}

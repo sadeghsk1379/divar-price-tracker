@@ -1,0 +1,49 @@
+name: Wrong verdict
+description: The tool said buy/don't buy and it was wrong
+labels: ["verdict", "needs-test"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is the most valuable kind of report for this project. A verdict that
+        is confidently wrong costs someone money.
+
+        If you can, add a failing case to `test_profit.py` — a PR with a failing
+        test is worth more than an issue.
+
+  - type: textarea
+    id: listings
+    attributes:
+      label: The listings involved
+      description: Titles, prices, condition. Paste them as a list.
+      render: text
+      placeholder: |
+        آیفون ۱۳ نرمال ۱۲۸ گیگ — کارکرده — 105,000,000
+        آیفون ۱۳ نرمال ۱۲۸ گیگ — کارکرده — 108,000,000
+        ...
+    validations:
+      required: true
+
+  - type: input
+    id: verdict
+    attributes:
+      label: What verdict was produced?
+      placeholder: profitable · +12% · buy
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it wrong?
+      description: Point at the reasoning, not just the number.
+    validations:
+      required: true
+
+  - type: input
+    id: thresholds
+    attributes:
+      label: Your analysis settings
+      placeholder: risk_pct=8, threshold_pct=10, min_samples=5
+    validations:
+      required: false

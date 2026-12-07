@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue
+    url: https://github.com/sadeghsk1379/divar-price-tracker/security/policy
+    about: Do not open a public issue for a vulnerability — see SECURITY.md.
+  - name: Question or idea
+    url: https://github.com/sadeghsk1379/divar-price-tracker/discussions
+    about: For anything that is not a bug or a wrong verdict.

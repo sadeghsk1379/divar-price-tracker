@@ -1,0 +1,34 @@
+# --- runtime output ---------------------------------------------------------
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.db-journal
+report.html
+*.log
+
+# --- python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- editors / os ----------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- local overrides -------------------------------------------------------
+config.local.json

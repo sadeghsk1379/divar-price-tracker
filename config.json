@@ -1,0 +1,352 @@
+{
+  "interval_seconds": 120,
+  "max_pages": 3,
+  "request_delay_seconds": 1.2,
+  "report_file": "report.html",
+  "database": "data/divar.db",
+  "open_browser": true,
+  "use_system_proxy": false,
+  "targets": [
+    {
+      "name": "آیفون ۱۳ — تهران",
+      "url": "https://divar.ir/s/tehran/mobile-phones?q=آیفون ۱۳",
+      "ref": {
+        "stock": {
+          "ok": true,
+          "has_price": true,
+          "prk": "703e11cf-8b6d-4b17-9ca9-b62efbb0e1c8",
+          "name": "گوشی اپل (استوک) iPhone 13 | حافظه 128 گیگابایت",
+          "name2": "Apple iPhone 13 (Stock) 128 GB",
+          "stock": "stock",
+          "stock_label": "کارکرده",
+          "url": "https://torob.com/p/703e11cf-8b6d-4b17-9ca9-b62efbb0e1c8/%DA%AF%D9%88%D8%B4%DB%8C-%D8%A7%D9%BE%D9%84-%D8%A7%D8%B3%D8%AA%D9%88%DA%A9-iphone-13-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-128-%DA%AF%DB%8C%DA%AF%D8%A7%D8%A8%D8%A7%DB%8C%D8%AA",
+          "api_min_price": 81000000,
+          "api_max_price": 133640000,
+          "n_offers": 13,
+          "n_priced": 7,
+          "n_zero": 6,
+          "n_dropped": 0,
+          "min": 81000000,
+          "max": 133640000,
+          "median": 108999000,
+          "p25": 97085000,
+          "p75": 122320000,
+          "stats": {
+            "n": 7,
+            "n_priced": 7,
+            "min": 81000000,
+            "max": 133640000,
+            "min_raw": 81000000,
+            "max_raw": 133640000,
+            "min_valid": 81000000,
+            "max_valid": 133640000,
+            "avg": 108921286,
+            "median": 108999000,
+            "p25": 97085000,
+            "p75": 122320000,
+            "fair": 108999000,
+            "trimmed_avg": 108921286,
+            "outliers": 0,
+            "bins": [
+              {
+                "from": 82551000,
+                "to": 85932382,
+                "count": 1
+              },
+              {
+                "from": 85932382,
+                "to": 89452269,
+                "count": 1
+              },
+              {
+                "from": 89452269,
+                "to": 93116334,
+                "count": 0
+              },
+              {
+                "from": 93116334,
+                "to": 96930484,
+                "count": 0
+              },
+              {
+                "from": 96930484,
+                "to": 100900866,
+                "count": 0
+              },
+              {
+                "from": 100900866,
+                "to": 105033879,
+                "count": 0
+              },
+              {
+                "from": 105033879,
+                "to": 109336184,
+                "count": 2
+              },
+              {
+                "from": 109336184,
+                "to": 113814717,
+                "count": 1
+              },
+              {
+                "from": 113814717,
+                "to": 118476696,
+                "count": 0
+              },
+              {
+                "from": 118476696,
+                "to": 123329635,
+                "count": 0
+              },
+              {
+                "from": 123329635,
+                "to": 128381355,
+                "count": 0
+              },
+              {
+                "from": 128381355,
+                "to": 133640000,
+                "count": 2
+              }
+            ],
+            "fence_lo": 68003337,
+            "fence_hi": 172778389,
+            "suspect_low": 0,
+            "suspect_high": 0,
+            "log_scale": true
+          },
+          "cheapest": [
+            {
+              "price": 81000000,
+              "price_text": "۸۱٫۰۰۰٫۰۰۰ تومان",
+              "shop": "آیزون سنتر",
+              "shop_city": "",
+              "name": "گوشی آیفون 13 نرمال کارکرده استوک | حافظه 128 گیگابایت | دو سیم بدون ریجستری (رنگ سفید آبی موجود)",
+              "shop_id": 349479,
+              "prk": "a4fd0fc2-85ba-4a03-a33c-5d87bbd9bf2f",
+              "url": "https://api.torob.com/v4/product-page/redirect/?source=next_desktop&uid=&discover_method=direct&_bt__experiment=&search_id=&suid=&bvid=01a0f66d276c75e78952b06b4376f358&session_id=sjmyielohjqefrszfvprhjxdpudebmvv&device_id=&algorithm=&prk=a4fd0fc2-85ba-4a03-a33c-5d87bbd9bf2f&btn=buy&shop_rank=0&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=",
+              "is_adv": false,
+              "postage": "",
+              "last_change": "دیروز",
+              "used_hint": true
+            },
+            {
+              "price": 86170000,
+              "price_text": "۸۶٫۱۷۰٫۰۰۰ تومان",
+              "shop": "آترین کالا",
+              "shop_city": "تهران",
+              "name": "گوشی آیفون 13 حافظه 128 گیگابایت بدون رجیستر استوک",
+              "shop_id": 58,
+              "prk": "d7d867cd-d849-4fcb-9ac6-c164e52bddb5",
+              "url": "https://api.torob.com/v4/product-page/redirect/?source=next_desktop&uid=&discover_method=direct&_bt__experiment=&search_id=&suid=&bvid=01a0f66d276c75e78952b06b4376f358&session_id=sjmyielohjqefrszfvprhjxdpudebmvv&device_id=&algorithm=&prk=d7d867cd-d849-4fcb-9ac6-c164e52bddb5&btn=buy&shop_rank=1&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=",
+              "is_adv": false,
+              "postage": "",
+              "last_change": "۱۸ ساعت پیش",
+              "used_hint": true
+            },
+            {
+              "price": 108000000,
+              "price_text": "۱۰۸٫۰۰۰٫۰۰۰ تومان",
+              "shop": "گوشی لند",
+              "shop_city": "تهران",
+              "name": "گوشی اپل IPHONE 13 | حافظه 128 GB | رم 4 گیگابایت | استوک (رجیستر شده)",
+              "shop_id": 164094,
+              "prk": "6b5e3cd4-788d-4187-b66c-7ad37ec5219c",
+              "url": "https://api.torob.com/v4/product-page/redirect/?source=next_desktop&uid=&discover_method=direct&_bt__experiment=&search_id=&suid=&bvid=01a0f66d276c75e78952b06b4376f358&session_id=sjmyielohjqefrszfvprhjxdpudebmvv&device_id=&algorithm=&prk=6b5e3cd4-788d-4187-b66c-7ad37ec5219c&btn=buy&shop_rank=2&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=",
+              "is_adv": false,
+              "postage": "",
+              "last_change": "۲۹ روز پیش",
+              "used_hint": true
+            },
+            {
+              "price": 108999000,
+              "price_text": "۱۰۸٫۹۹۹٫۰۰۰ تومان",
+              "shop": "کال تو تک",
+              "shop_city": "تهران",
+              "name": "گوشی موبایل اپل مدل iPhone 13 ظرفیت 128 گیگابایت دو سیم کارت کارکرده",
+              "shop_id": 71632,
+              "prk": "8cac3fef-79bf-453e-86de-dd278047940f",
+              "url": "https://api.torob.com/v4/product-page/redirect/?source=next_desktop&uid=&discover_method=direct&_bt__experiment=&search_id=&suid=&bvid=01a0f66d276c75e78952b06b4376f358&session_id=sjmyielohjqefrszfvprhjxdpudebmvv&device_id=&algorithm=&prk=8cac3fef-79bf-453e-86de-dd278047940f&btn=buy&shop_rank=3&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=",
+              "is_adv": false,
+              "postage": "",
+              "last_change": "۱۸ روز پیش",
+              "used_hint": true
+            },
+            {
+              "price": 111000000,
+              "price_text": "۱۱۱٫۰۰۰٫۰۰۰ تومان",
+              "shop": "اپل اینجا",
+              "shop_city": "تهران",
+              "name": "گوشی اپل (استوک) 13 Iphone حافظه 128 گیگابایت",
+              "shop_id": 63281,
+              "prk": "b6edd6de-c644-46d7-aac9-96a55147ea99",
+              "url": "https://api.torob.com/v4/product-page/redirect/?source=next_desktop&uid=&discover_method=direct&_bt__experiment=&search_id=&suid=&bvid=01a0f66d276c75e78952b06b4376f358&session_id=sjmyielohjqefrszfvprhjxdpudebmvv&device_id=&algorithm=&prk=b6edd6de-c644-46d7-aac9-96a55147ea99&btn=buy&shop_rank=4&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=",
+              "is_adv": false,
+              "postage": "",
+              "last_change": "۱ ماه و ۶ روز پیش",
+              "used_hint": true
+            }
+          ],
+          "fetched_at": "2026-10-01T11:15:46"
+        },
+        "new": {
+          "ok": true,
+          "has_price": true,
+          "prk": "54b035ab-6415-404a-9308-f0c28c09cb64",
+          "name": "گوشی اپل iPhone 13 (Not Active) | حافظه 128 گیگابایت",
+          "name2": "Apple iPhone 13 (Not Active) 128 GB",
+          "stock": "new",
+          "stock_label": "نو",
+          "url": "https://torob.com/p/54b035ab-6415-404a-9308-f0c28c09cb64/%DA%AF%D9%88%D8%B4%DB%8C-%D8%A7%D9%BE%D9%84-iphone-13-not-active-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-128-%DA%AF%DB%8C%DA%AF%D8%A7%D8%A8%D8%A7%DB%8C%D8%AA",
+          "api_min_price": 160000000,
+          "api_max_price": 210000000,
+          "n_offers": 62,
+          "n_priced": 2,
+          "n_zero": 60,
+          "n_dropped": 0,
+          "min": 160000000,
+          "max": 210000000,
+          "median": 185000000,
+          "p25": 172500000,
+          "p75": 197500000,
+          "stats": {
+            "n": 2,
+            "n_priced": 2,
+            "min": 160000000,
+            "max": 210000000,
+            "min_raw": 160000000,
+            "max_raw": 210000000,
+            "min_valid": 160000000,
+            "max_valid": 210000000,
+            "avg": 185000000,
+            "median": 185000000,
+            "p25": 172500000,
+            "p75": 197500000,
+            "fair": 185000000,
+            "trimmed_avg": 185000000,
+            "outliers": 0,
+            "bins": [
+              {
+                "from": 162500000,
+                "to": 165844253,
+                "count": 1
+              },
+              {
+                "from": 165844253,
+                "to": 169257331,
+                "count": 0
+              },
+              {
+                "from": 169257331,
+                "to": 172740650,
+                "count": 0
+              },
+              {
+                "from": 172740650,
+                "to": 176295656,
+                "count": 0
+              },
+              {
+                "from": 176295656,
+                "to": 179923824,
+                "count": 0
+              },
+              {
+                "from": 179923824,
+                "to": 183626659,
+                "count": 0
+              },
+              {
+                "from": 183626659,
+                "to": 187405699,
+                "count": 0
+              },
+              {
+                "from": 187405699,
+                "to": 191262512,
+                "count": 0
+              },
+              {
+                "from": 191262512,
+                "to": 195198698,
+                "count": 0
+              },
+              {
+                "from": 195198698,
+                "to": 199215891,
+                "count": 0
+              },
+              {
+                "from": 199215891,
+                "to": 203315758,
+                "count": 0
+              },
+              {
+                "from": 203315758,
+                "to": 207500000,
+                "count": 1
+              }
+            ],
+            "fence_lo": 139659449,
+            "fence_hi": 240585223,
+            "suspect_low": 0,
+            "suspect_high": 0,
+            "log_scale": true
+          },
+          "cheapest": [
+            {
+              "price": 160000000,
+              "price_text": "۱۶۰٫۰۰۰٫۰۰۰ تومان",
+              "shop": "دیجی پویا",
+              "shop_city": "مشهد",
+              "name": "گوشی اپل IPhone 13 با ظرفیت 128 گیگابایت (پارت HNA) - Not Active ا Apple IPhone 13 HNA 128GB Not Active Mobile Phone",
+              "shop_id": 7578,
+              "prk": "415628be-675d-4244-8691-00cc5cca0da8",
+              "url": "https://api.torob.com/v4/product-page/redirect/?source=next_desktop&uid=&discover_method=direct&_bt__experiment=&search_id=&suid=&bvid=01a0f66dd2887030821be33d22219a21&session_id=gqmefqpefixuqghnqxxrvvibxmumwmkv&device_id=&algorithm=&prk=415628be-675d-4244-8691-00cc5cca0da8&btn=buy&shop_rank=0&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=",
+              "is_adv": false,
+              "postage": "هزینه ارسال ۱۹۵٫۰۰۰ تومان",
+              "last_change": "۱۶ ساعت پیش",
+              "used_hint": false
+            },
+            {
+              "price": 210000000,
+              "price_text": "۲۱۰٫۰۰۰٫۰۰۰ تومان",
+              "shop": "ولفی استور",
+              "shop_city": "مشهد",
+              "name": "گوشی موبایل اپل مدل (Not Active) iPhone 13 ظرفیت 128 گیگابایت و رم 4 گیگابایت",
+              "shop_id": 264101,
+              "prk": "fe808f3a-f56a-42b5-9d6b-0a14b041958c",
+              "url": "https://api.torob.com/v4/product-page/redirect/?source=next_desktop&uid=&discover_method=direct&_bt__experiment=&search_id=&suid=&bvid=01a0f66dd2887030821be33d22219a21&session_id=gqmefqpefixuqghnqxxrvvibxmumwmkv&device_id=&algorithm=&prk=fe808f3a-f56a-42b5-9d6b-0a14b041958c&btn=buy&shop_rank=1&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=",
+              "is_adv": false,
+              "postage": "",
+              "last_change": "۱۷ ساعت پیش",
+              "used_hint": false
+            }
+          ],
+          "fetched_at": "2026-10-01T11:16:30"
+        }
+      }
+    },
+    {
+      "name": "پراید — تهران",
+      "city": "tehran",
+      "category": "cars",
+      "query": "پراید"
+    },
+    {
+      "name": "آپارتمان ۱۰۰ متری — تهران",
+      "city": "tehran",
+      "category": "apartment-sell",
+      "price_min": 5000000000
+    }
+  ],
+  "analysis": {
+    "threshold_pct": 10.0,
+    "sell_fee_pct": 0.0,
+    "risk_pct": 8.0,
+    "shipping": 0,
+    "promo": 0,
+    "min_group": 3
+  },
+  "_serve": false
+}
