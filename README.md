@@ -83,13 +83,13 @@ python run_tests.py                    # run the test suite
 
 ```mermaid
 flowchart LR
-    A[config.json<br/>targets] --> B[divar_tracker.py<br/>scrape + store]
-    B --> C[(SQLite<br/>price history)]
-    C --> D[autoref.py<br/>product keys]
-    D --> E[torob_ref.py<br/>reference prices]
-    E --> F[profit.py<br/>verdicts]
-    F --> G[report.html<br/>dashboard]
-    C --> G
+  A["config.json"] --> B["divar_tracker.py"]
+  B --> C[("SQLite")]
+  C --> D["autoref.py"]
+  D --> E["torob_ref.py"]
+  E --> F["profit.py"]
+  F --> G["report.html"]
+  C --> G
 ```
 
 | Module | Responsibility |
