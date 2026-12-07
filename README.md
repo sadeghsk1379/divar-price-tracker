@@ -81,15 +81,14 @@ python run_tests.py                    # run the test suite
 
 ## How it works
 
-```mermaid
-flowchart LR
-  A["config.json"] --> B["divar_tracker.py"]
-  B --> C[("SQLite")]
-  C --> D["autoref.py"]
-  D --> E["torob_ref.py"]
-  E --> F["profit.py"]
-  F --> G["report.html"]
-  C --> G
+```
+config.json
+    │
+    ▼
+divar_tracker.py ──▶ SQLite ──▶ autoref.py ──▶ torob_ref.py ──▶ profit.py
+                                                                   │
+                                                                   ▼
+                                                              report.html
 ```
 
 | Module | Responsibility |
